@@ -7,10 +7,10 @@
 ## Who is Tashrique? 🤷🏻‍♂️ 
 
 * [UC Berkeley](https://www.berkeley.edu/) 🐻 Computer Science 💻
-* [Williams College](https://www.williams.edu) 💜🐮 Computer Science + Mathematics 📊
+* [Williams College](https://www.williams.edu) 💜🐮 Computer Science + Statistics 📊
 
-- Incoming SWE (Summer 2025) at [Meta](www.meta.com) 
-- Current SWE at [PowWater Limited](powwater.com) 💧
+- Machine Learning SWE at [Meta](www.meta.com), ex-SWE Intern
+- ex-SWE at [PowWater Limited](powwater.com) 💧
 - ex-SWE Intern at [The Kive Company](https://www.artkiveapp.com) 🎨
 - ex-SWE Intern at [The Legal Accountability Project](https://www.legalaccountabilityproject.org/)
 
